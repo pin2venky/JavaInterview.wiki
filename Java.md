@@ -2,8 +2,8 @@ Welcome to the JavaInterview wiki!
 
 ## Core Java Concurrency Collections Examples
 
-### Relevant Articles: 
 - [Guide to java.util.concurrent.BlockingQueue](http://tutorials.jenkov.com/java-util-concurrent/blockingqueue.html)
+> 
 - [Guide to java.util.concurrent.BlockingQueue](http://www.baeldung.com/java-blocking-queue)
 - [A Guide to ConcurrentMap](http://www.baeldung.com/java-concurrent-map)
 - [Guide to PriorityBlockingQueue in Java](http://www.baeldung.com/java-priority-blocking-queue)
@@ -15,3 +15,13 @@ Welcome to the JavaInterview wiki!
 - [Guide to the ConcurrentSkipListMap](http://www.baeldung.com/java-concurrent-skip-list-map)
 - [Guide to CopyOnWriteArrayList](http://www.baeldung.com/java-copy-on-write-arraylist)
 - 
+
+ArrayBlockingQueue
+DelayQueue
+LinkedBlockingQueue
+PriorityBlockingQueue
+SynchronousQueue
+
+
+https://www.webucator.com/tutorial/advanced-oracle-sql-queries/using-subqueries.cfm
+http://www.srikanthtechnologies.com/oracle/dec9/hrqueries.html
