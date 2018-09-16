@@ -16,12 +16,8 @@ Welcome to the JavaInterview wiki!
 - [Guide to CopyOnWriteArrayList](http://www.baeldung.com/java-copy-on-write-arraylist)
 - 
 
-ArrayBlockingQueue
-DelayQueue
-LinkedBlockingQueue
-PriorityBlockingQueue
-SynchronousQueue
 
 
 https://www.webucator.com/tutorial/advanced-oracle-sql-queries/using-subqueries.cfm
 http://www.srikanthtechnologies.com/oracle/dec9/hrqueries.html
+https://www.webucator.com/tutorial/advanced-oracle-sql-queries/using-subqueries.cfm
