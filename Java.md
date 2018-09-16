@@ -22,7 +22,7 @@ https://www.webucator.com/tutorial/advanced-oracle-sql-queries/using-subqueries.
 http://www.srikanthtechnologies.com/oracle/dec9/hrqueries.html
 https://www.webucator.com/tutorial/advanced-oracle-sql-queries/using-subqueries.cfm
 
-
+https://livesql.oracle.com/apex/f?p=590:1:100562369723442::NO:::
 ```sql
 SELECT * 
 FROM hr.employees e1 
