@@ -1,5 +1,11 @@
 Welcome to the JavaInterview wiki!
 
+Amazon
+* How will you analyse Out of memory exceptions in your application?
+* How will you analyse Deadlock in your application?
+* Write a custom unchecked exception.
+* Write a program that will cause StackOverflowException.
+
 ## Core Java Concurrency Collections Examples
 
 - [Guide to java.util.concurrent.BlockingQueue](http://tutorials.jenkov.com/java-util-concurrent/blockingqueue.html)
