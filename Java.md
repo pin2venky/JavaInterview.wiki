@@ -10,7 +10,7 @@ Here I am sending some more questions based on couple of interviews happened tod
 
 Please go thru them.
 
- 
+ https://blogs.oracle.com/sql/how-to-find-and-delete-duplicate-rows-with-sql
 
 Basic properties of OOPS concepts.
 
