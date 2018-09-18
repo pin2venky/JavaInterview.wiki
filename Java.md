@@ -1,11 +1,161 @@
 Welcome to the JavaInterview wiki!
-
+Java features
 Amazon
 * How will you analyse Out of memory exceptions in your application?
 * How will you analyse Deadlock in your application?
 * Write a custom unchecked exception.
 * Write a program that will cause StackOverflowException.
 
+Here I am sending some more questions based on couple of interviews happened today.
+
+Please go thru them.
+
+ 
+
+Basic properties of OOPS concepts.
+
+when you go for anstract class and when you go for interfaces?
+
+Have u used Generics?  where they used and how they can be used?
+
+have you used in your project.
+
+String immutable questions
+
+String Constant Pool
+
+S1 = ":abc"
+
+S2 = "abc"
+
+ 
+
+compare the strings what is the output true or false.
+
+S3 = new string ("abc")  -- Heap
+
+Compare these strings
+
+ 
+
+overload equal method.
+
+overloading.
+
+ 
+
+override
+
+with comparator logic. how you can compare the objects or classes.
+
+write code for comparing two objects.
+
+ 
+
+hashcode API?
+
+ 
+
+I have class A, implements interace I
+
+B extends A.
+
+define a collecton which should be capable of holding A, B and I.
+
+ 
+
+SQL server.
+
+difference between the Oracle and MS SQL.
+
+How to Otimizing the SQL query performance.?
+
+ 
+
+How do you approach to identify a SQL query is consuming more time?
+
+ 
+
+Any Experiennce in Backup and recovery.
+
+experience in writing Stored procedures.
+
+ 
+
+ 
+
+how u test the code?
+
+unit testing of your code?  Junit drivers.
+
+Exposure towards to EJB.
+
+ 
+
+SQL question:
+
+user table and address table
+
+give me list of users who stay at particular address.
+
+ 
+
+user table which contains 1000 records
+
+questions on getting max valued records and some more sql questions on sorting the table based on a cloumn.
+
+ 
+
+ 
+
+ 
+
+if you have experience on REST APIs, questions on REST APIs.
+
+Authentication and Authorization requirements?
+
+Spring frame work questions..
+
+EJB questions.. if you have expereince on EJB
+
+questions on concurrency.. multithreaded class whcih has defined at class level.
+
+multithreading handling at collections,
+
+(synchronization key usage)
+
+Synchronization at the class level.
+
+Check your hands on skills in JAVA.. like writing string and collection based code.
+Differences of Oracle SQL and MS SQL in terms of setup, tools and query language.
+Some practical situations.. like how you attack a issue or problem.. what kind of information is required to work on issue.. Generally in a product company we expect logs/traces.. so customer will be expecting this kind of response.
+He may be asking about your last two projects experience.  You explain with technical details..  just be soft spoking.. tell whatever you have done earlier.. no tension.. just be free..  if you don’t know anything.. say don’t know..
+He may also ask questions on what process you have followed in previous projects..  Agile or waterfall model..
+There may be questions on processes.. if it is agile..  questions on sprints process..etc.
+How do you call the public API and debug.
+Expect some questions on your experience, for e.g If you have told restful services implementation.Then questions like,  what is the input for restful service. what method was used for the REST ful web services.
+what is your experience in terms of understanding SQL.
+How to get data from two tables.
+In Java, How you do handle exceptional handling..
+In Java, Custom exception, extending.
+what is the style of solving the issues, How much you explore in net to identify the problem.
+Customer may ask questions on EJBs, APachMQ and Spring Beans if u have knowledge on these.
+ Also,
+
+Go thru some basic SQL queries..   so that you can answer if any SQL query questions are asked.
+
+Refer this video.
+
+https://www.youtube.com/watch?v=fvPddKyHxpQ&list=PL6n9fhu94yhXcztdLO7i6mdyaegC8CJwR
+
+ 
+
+FYI..
+
+This short video implements Apache MQ
+
+https://www.youtube.com/watch?v=PGVw72DQMng
+--------
 ## Core Java Concurrency Collections Examples
 
 - [Guide to java.util.concurrent.BlockingQueue](http://tutorials.jenkov.com/java-util-concurrent/blockingqueue.html)
